@@ -42,7 +42,7 @@ body {
     border: 1px solid #ddd;
     box-sizing: border-box;
     background-color: #fff;
-    transition: background-color 0.1s, opacity 0.01s;
+    transition: background-color 0.1s, opacity 0.3s;
 }
 .square:hover {
     background-color: #e0e0e0;
